@@ -1,568 +1,598 @@
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TED Ingeniería | Diseño y Ejecución Eléctrica</title>
-    
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Phosphor Icons -->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>TED Ingeniería | Diseño y Ejecución Eléctrica</title>
+  
+   <!-- Google Fonts: Inter -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  
+   <!-- Tailwind CSS -->
+   <script src="https://cdn.tailwindcss.com"></script>
+  
+   <!-- Phosphor Icons -->
+   <script src="https://unpkg.com/@phosphor-icons/web"></script>
 
-    <!-- Tailwind Config -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        carmin: '#CE2926',
-                        ash: '#1F1D1D',
-                        pearl: '#F2F2F2',
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .fade-in { animation: fadeIn 1s ease-in-out; }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    </style>
+
+   <!-- Tailwind Config -->
+   <script>
+       tailwind.config = {
+           theme: {
+               extend: {
+                   colors: {
+                       carmin: '#CE2926',
+                       ash: '#1F1D1D',
+                       pearl: '#F2F2F2',
+                   },
+                   fontFamily: {
+                       sans: ['Inter', 'sans-serif'],
+                   }
+               }
+           }
+       }
+   </script>
+   <style>
+       .fade-in { animation: fadeIn 1s ease-in-out; }
+       @keyframes fadeIn {
+           from { opacity: 0; transform: translateY(20px); }
+           to { opacity: 1; transform: translateY(0); }
+       }
+   </style>
 </head>
 <body class="font-sans bg-pearl text-ash antialiased">
 
-    <!-- Navbar -->
-    <nav class="bg-white/90 backdrop-blur-md fixed w-full z-50 border-b border-gray-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20 items-center">
-                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
-                    <div class="text-3xl font-extrabold tracking-tighter flex items-center">
-                        <span class="text-carmin">TED</span>
-                        <i class="ph-fill ph-lightning text-carmin mx-1"></i>
-                    </div>
-                    <span class="font-semibold text-xs tracking-widest text-gray-500 uppercase mt-1">Ingeniería</span>
-                </div>
-                <div class="hidden md:flex space-x-8 items-center font-medium">
-                    <a href="#servicios" class="text-gray-600 hover:text-carmin transition-colors">Servicios</a>
-                    <a href="#nosotros" class="text-gray-600 hover:text-carmin transition-colors">Nuestro Enfoque</a>
-                    <a href="#proyectos-diseno" class="text-gray-600 hover:text-carmin transition-colors">Proyectos</a>
-                    <a href="#contacto" class="bg-carmin text-white px-6 py-2.5 rounded-sm hover:bg-red-800 transition-colors shadow-lg shadow-red-500/30">
-                        Agendar Asesoría
-                    </a>
-                </div>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 bg-ash overflow-hidden">
-        <!-- SVG Hero Background -->
-        <div class="absolute inset-0 z-0 opacity-10">
-            <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.5"/>
-                    </pattern>
-                </defs>
-                <rect width="100%" height="100%" fill="url(#grid)" />
-                <circle cx="80%" cy="20%" r="300" fill="none" stroke="#CE2926" stroke-width="2" opacity="0.3"/>
-                <circle cx="80%" cy="20%" r="200" fill="none" stroke="#CE2926" stroke-width="1" opacity="0.2"/>
-            </svg>
-        </div>
-        <div class="absolute inset-0 bg-gradient-to-r from-ash via-ash/90 to-transparent z-10"></div>
-        
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 fade-in">
-            <div class="max-w-2xl">
-                <span class="text-carmin font-bold tracking-widest uppercase text-sm mb-4 block">Baja y Media Tensión</span>
-                <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6 tracking-tight">
-                    Diseñamos <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">soluciones,</span><br>
-                    construimos <span class="text-carmin">confianza.</span>
-                </h1>
-                <p class="text-xl text-gray-300 mb-8 font-light">
-                    Aliados estratégicos para la infraestructura eléctrica de su proyecto. Garantizamos cumplimiento RETIE, confiabilidad operativa y eficiencia energética en el sector industrial, comercial y residencial.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="#contacto" class="bg-carmin text-white text-center px-8 py-4 rounded-sm font-semibold text-lg hover:bg-red-800 transition-colors flex items-center justify-center gap-2 group">
-                        Solicitar Diagnóstico Técnico
-                        <i class="ph-bold ph-arrow-right group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                    <a href="#servicios" class="bg-transparent border border-white/30 text-white text-center px-8 py-4 rounded-sm font-semibold text-lg hover:bg-white/10 transition-colors">
-                        Ver Portafolio
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+   <!-- Navbar -->
+   <nav class="bg-white/90 backdrop-blur-md fixed w-full z-50 border-b border-gray-200">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="flex justify-between h-20 items-center">
+               <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                   <div class="text-3xl font-extrabold tracking-tighter flex items-center">
+                       <span class="text-carmin">TED</span>
+                       <i class="ph-fill ph-lightning text-carmin mx-1"></i>
+                   </div>
+                   <span class="font-semibold text-xs tracking-widest text-gray-500 uppercase mt-1">Ingeniería</span>
+               </div>
+               <div class="hidden md:flex space-x-8 items-center font-medium">
+                   <a href="#servicios" class="text-gray-600 hover:text-carmin transition-colors">Servicios</a>
+                   <a href="#nosotros" class="text-gray-600 hover:text-carmin transition-colors">Nuestro Enfoque</a>
+                   <a href="#proyectos-diseno" class="text-gray-600 hover:text-carmin transition-colors">Proyectos</a>
+                   <a href="#contacto" class="bg-carmin text-white px-6 py-2.5 rounded-sm hover:bg-red-800 transition-colors shadow-lg shadow-red-500/30">
+                       Agendar Asesoría
+                   </a>
+               </div>
+           </div>
+       </div>
+   </nav>
 
-    <!-- About Teddy / El Liderazgo -->
-    <section id="nosotros" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                <div class="relative">
-                    <div class="aspect-[4/5] bg-gray-200 rounded-sm overflow-hidden relative group shadow-xl">
-                        <img src="https://static.wixstatic.com/media/fb8f3d_5f36a4837e4247519f7a827b978ec7e8~mv2.jpg/v1/fill/w_617,h_354,al_c,lg_1,q_80,enc_avif,quality_auto/ted_edited.jpg" alt="Teddy Martinez - Ingeniero Líder" id="img-teddy" class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-700">
-                        <div class="absolute bottom-0 left-0 bg-carmin text-white p-6 w-5/6 shadow-lg border-t-4 border-black">
-                            <h3 class="text-2xl font-bold">Teddy Martinez Madariaga</h3>
-                            <p class="text-sm mt-1 font-light">Ingeniero Electricista - U. Nacional</p>
-                            <a href="https://www.linkedin.com/in/teddy-martinez-madariaga-752144106/" target="_blank" class="inline-flex items-center gap-2 mt-3 text-white hover:text-gray-200 transition">
-                                <i class="ph-fill ph-linkedin-logo text-xl"></i> Ver perfil profesional
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <h2 class="text-3xl font-bold mb-6 text-ash tracking-tight">Experiencia técnica y liderazgo, <span class="text-carmin">a su disposición.</span></h2>
-                    <p class="text-gray-600 mb-4 leading-relaxed">
-                        Liderados por <strong>Teddy Martinez</strong>, combinamos el rigor académico de la Universidad Nacional de Colombia con una sólida trayectoria en campo. Nos especializamos en redes de media y baja tensión, cumplimiento normativo (RETIE, NTC 2050) y desarrollo de proyectos integrales.
-                    </p>
-                    <p class="text-gray-600 mb-6 leading-relaxed">
-                        Nuestra experiencia abarca desde el diseño de subestaciones MT/BT hasta la dirección de obras y estandarización técnica para constructoras e industrias en la región Caribe y a nivel nacional.
-                    </p>
-                    <ul class="space-y-4 mb-8">
-                        <li class="flex items-start gap-3">
-                            <i class="ph-fill ph-check-circle text-carmin text-2xl mt-1"></i>
-                            <div>
-                                <strong class="block text-ash">Diseño y Normatividad</strong>
-                                <span class="text-gray-500 text-sm">Memorias de cálculo, presentaciones ante Operadores de Red e inspecciones RETIE.</span>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="ph-fill ph-check-circle text-carmin text-2xl mt-1"></i>
-                            <div>
-                                <strong class="block text-ash">Gestión "Llave en mano"</strong>
-                                <span class="text-gray-500 text-sm">Desde el diseño inicial hasta la puesta en servicio y certificación normativa.</span>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Services Grid -->
-    <section id="servicios" class="py-24 bg-pearl border-t border-gray-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <span class="text-carmin font-bold tracking-widest uppercase text-sm mb-2 block">Portafolio</span>
-                <h2 class="text-4xl font-bold text-ash tracking-tight">Soluciones Integrales</h2>
-                <p class="mt-4 text-gray-500 max-w-2xl mx-auto">Intervenimos en cada etapa del ciclo de vida de sus proyectos eléctricos para garantizar seguridad y rendimiento.</p>
-            </div>
+   <!-- Hero Section -->
+   <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 bg-ash overflow-hidden">
+       <!-- SVG Hero Background -->
+       <div class="absolute inset-0 z-0 opacity-10">
+           <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+               <defs>
+                   <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.5"/>
+                   </pattern>
+               </defs>
+               <rect width="100%" height="100%" fill="url(#grid)" />
+               <circle cx="80%" cy="20%" r="300" fill="none" stroke="#CE2926" stroke-width="2" opacity="0.3"/>
+               <circle cx="80%" cy="20%" r="200" fill="none" stroke="#CE2926" stroke-width="1" opacity="0.2"/>
+           </svg>
+       </div>
+       <div class="absolute inset-0 bg-gradient-to-r from-ash via-ash/90 to-transparent z-10"></div>
+      
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 fade-in">
+           <div class="max-w-2xl">
+               <span class="text-carmin font-bold tracking-widest uppercase text-sm mb-4 block">Baja y Media Tensión</span>
+               <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6 tracking-tight">
+                   Diseñamos <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">soluciones,</span><br>
+                   construimos <span class="text-carmin">confianza.</span>
+               </h1>
+               <p class="text-xl text-gray-300 mb-8 font-light">
+                   Aliados estratégicos para la infraestructura eléctrica de su proyecto. Garantizamos cumplimiento RETIE, confiabilidad operativa y eficiencia energética en el sector industrial, comercial y residencial.
+               </p>
+               <div class="flex flex-col sm:flex-row gap-4">
+                   <a href="#contacto" class="bg-carmin text-white text-center px-8 py-4 rounded-sm font-semibold text-lg hover:bg-red-800 transition-colors flex items-center justify-center gap-2 group">
+                       Solicitar Diagnóstico Técnico
+                       <i class="ph-bold ph-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                   </a>
+                   <a href="#servicios" class="bg-transparent border border-white/30 text-white text-center px-8 py-4 rounded-sm font-semibold text-lg hover:bg-white/10 transition-colors">
+                       Ver Portafolio
+                   </a>
+               </div>
+           </div>
+       </div>
+   </section>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-white p-8 rounded-sm border-t-4 border-carmin shadow-sm hover:shadow-xl transition-shadow group">
-                    <div class="bg-gray-100 w-14 h-14 flex items-center justify-center rounded-full mb-6 group-hover:bg-carmin group-hover:text-white transition-colors">
-                        <i class="ph ph-blueprint text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-3 text-ash">Diseño Eléctrico</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-4">Diseño de subestaciones, estudios de carga, cortocircuito y coordinación de protecciones para industria y constructoras.</p>
-                </div>
-                
-                <div class="bg-white p-8 rounded-sm border-t-4 border-black shadow-sm hover:shadow-xl transition-shadow group">
-                    <div class="bg-gray-100 w-14 h-14 flex items-center justify-center rounded-full mb-6 group-hover:bg-black group-hover:text-white transition-colors">
-                        <i class="ph ph-file-text text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-3 text-ash">Cumplimiento RETIE</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-4">Auditorías técnicas, declaraciones de cumplimiento y acompañamiento ante operadores de red para evitar multas.</p>
-                </div>
 
-                <div class="bg-white p-8 rounded-sm border-t-4 border-carmin shadow-sm hover:shadow-xl transition-shadow group">
-                    <div class="bg-gray-100 w-14 h-14 flex items-center justify-center rounded-full mb-6 group-hover:bg-carmin group-hover:text-white transition-colors">
-                        <i class="ph ph-wrench text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-3 text-ash">Montaje y Ejecución</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-4">Construcción de subestaciones, instalación de tableros, redes aéreas/subterráneas con estrictos controles de calidad.</p>
-                </div>
+   <!-- About Teddy / El Liderazgo -->
+   <section id="nosotros" class="py-20 bg-white">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+               <div class="relative">
+                   <div class="aspect-[4/5] bg-gray-200 rounded-sm overflow-hidden relative group shadow-xl">
+                       <img src="https://static.wixstatic.com/media/fb8f3d_5f36a4837e4247519f7a827b978ec7e8~mv2.jpg/v1/fill/w_617,h_354,al_c,lg_1,q_80,enc_avif,quality_auto/ted_edited.jpg" alt="Teddy Martinez - Ingeniero Líder" id="img-teddy" class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-700">
+                       <div class="absolute bottom-0 left-0 bg-carmin text-white p-6 w-5/6 shadow-lg border-t-4 border-black">
+                           <h3 class="text-2xl font-bold">Teddy Martinez Madariaga</h3>
+                           <p class="text-sm mt-1 font-light">Ingeniero Electricista - U. Nacional</p>
+                           <a href="https://www.linkedin.com/in/teddy-martinez-madariaga-752144106/" target="_blank" class="inline-flex items-center gap-2 mt-3 text-white hover:text-gray-200 transition">
+                               <i class="ph-fill ph-linkedin-logo text-xl"></i> Ver perfil profesional
+                           </a>
+                       </div>
+                   </div>
+               </div>
+               <div>
+                   <h2 class="text-3xl font-bold mb-6 text-ash tracking-tight">Experiencia técnica y liderazgo, <span class="text-carmin">a su disposición.</span></h2>
+                   <p class="text-gray-600 mb-4 leading-relaxed">
+                       Liderados por <strong>Teddy Martinez</strong>, combinamos el rigor académico de la Universidad Nacional de Colombia con una sólida trayectoria en campo. Nos especializamos en redes de media y baja tensión, cumplimiento normativo (RETIE, NTC 2050) y desarrollo de proyectos integrales.
+                   </p>
+                   <p class="text-gray-600 mb-6 leading-relaxed">
+                       Nuestra experiencia abarca desde el diseño de subestaciones MT/BT hasta la dirección de obras y estandarización técnica para constructoras e industrias en la región Caribe y a nivel nacional.
+                   </p>
+                   <ul class="space-y-4 mb-8">
+                       <li class="flex items-start gap-3">
+                           <i class="ph-fill ph-check-circle text-carmin text-2xl mt-1"></i>
+                           <div>
+                               <strong class="block text-ash">Diseño y Normatividad</strong>
+                               <span class="text-gray-500 text-sm">Memorias de cálculo, presentaciones ante Operadores de Red e inspecciones RETIE.</span>
+                           </div>
+                       </li>
+                       <li class="flex items-start gap-3">
+                           <i class="ph-fill ph-check-circle text-carmin text-2xl mt-1"></i>
+                           <div>
+                               <strong class="block text-ash">Gestión "Llave en mano"</strong>
+                               <span class="text-gray-500 text-sm">Desde el diseño inicial hasta la puesta en servicio y certificación normativa.</span>
+                           </div>
+                       </li>
+                   </ul>
+               </div>
+           </div>
+       </div>
+   </section>
 
-                <div class="bg-white p-8 rounded-sm border-t-4 border-black shadow-sm hover:shadow-xl transition-shadow group">
-                    <div class="bg-gray-100 w-14 h-14 flex items-center justify-center rounded-full mb-6 group-hover:bg-black group-hover:text-white transition-colors">
-                        <i class="ph ph-lightning text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-3 text-ash">Calidad de Energía</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-4">Mantenimiento preventivo, termografía, evaluación de armónicos y optimización de consumo para reducir costos operativos.</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Marcas / Empresas Aliadas -->
-    <section class="py-12 bg-white border-b border-gray-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <p class="text-center text-sm font-semibold text-gray-400 uppercase tracking-widest mb-8">Empresas que han confiado en nuestro equipo</p>
-            <div class="flex flex-wrap justify-center items-center gap-12 opacity-80 grayscale hover:grayscale-0 transition-all duration-500">
-                <img src="https://static.wixstatic.com/media/fb8f3d_254b114883004e6fbd41309d6fa622a0~mv2.jpg/v1/fill/w_494,h_300,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/339562338_2492641340884319_5930665239782782309_n.jpg" alt="Empresa Aliada" class="h-16 md:h-20 object-contain mix-blend-multiply">
-                <img src="https://static.wixstatic.com/media/fb8f3d_f3e4590229ba441fba5fa5ec2f60d0f2~mv2.png/v1/fill/w_494,h_300,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Sin%20t%C3%ADtulo_edited.png" alt="Empresa Aliada" class="h-16 md:h-20 object-contain mix-blend-multiply">
-                <img src="https://static.wixstatic.com/media/fb8f3d_bad763846f0344419a57b818c8a34d7c~mv2.png/v1/fill/w_286,h_173,al_c,lg_1,q_85,enc_avif,quality_auto/Sin%20t%C3%ADtulo1_edited_edited.png" alt="Empresa Aliada" class="h-16 md:h-20 object-contain mix-blend-multiply">
-            </div>
-        </div>
-    </section>
+   <!-- Services Grid -->
+   <section id="servicios" class="py-24 bg-pearl border-t border-gray-200">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="text-center mb-16">
+               <span class="text-carmin font-bold tracking-widest uppercase text-sm mb-2 block">Portafolio</span>
+               <h2 class="text-4xl font-bold text-ash tracking-tight">Soluciones Integrales</h2>
+               <p class="mt-4 text-gray-500 max-w-2xl mx-auto">Intervenimos en cada etapa del ciclo de vida de sus proyectos eléctricos para garantizar seguridad y rendimiento.</p>
+           </div>
 
-    <!-- Proyectos Ejecutados (Diseño - SVG Graphics) -->
-    <section id="proyectos-diseno" class="py-20 bg-ash text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="mb-12">
-                <span class="text-carmin font-bold tracking-widest uppercase text-sm mb-2 block">Portafolio Visual</span>
-                <h2 class="text-3xl font-bold tracking-tight">Proyectos de Diseño Eléctrico</h2>
-                <p class="text-gray-400 mt-2">Esquemas, modelados y diseños de subestaciones.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- SVG Diseño 1: Esquema Unifilar -->
-                <div class="bg-black rounded-sm overflow-hidden group border border-white/10">
-                    <div class="aspect-video bg-[#0a0a0a] relative overflow-hidden flex items-center justify-center p-4">
-                        <svg viewBox="0 0 200 150" class="w-full h-full stroke-carmin fill-none group-hover:scale-105 transition-transform duration-500">
-                            <!-- Línea principal MT -->
-                            <line x1="20" y1="30" x2="180" y2="30" stroke-width="3"/>
-                            <!-- Derivación a trafo -->
-                            <line x1="100" y1="30" x2="100" y2="60" stroke-width="2"/>
-                            <!-- Símbolo de transformador -->
-                            <circle cx="100" cy="70" r="10" stroke-width="2"/>
-                            <circle cx="100" cy="85" r="10" stroke-width="2"/>
-                            <!-- Línea BT -->
-                            <line x1="100" y1="95" x2="100" y2="120" stroke-width="2"/>
-                            <line x1="60" y1="120" x2="140" y2="120" stroke-width="3" stroke="#F2F2F2"/>
-                            <!-- Cargas -->
-                            <path d="M 70 120 L 70 140 M 100 120 L 100 140 M 130 120 L 130 140" stroke-width="2" stroke="#F2F2F2"/>
-                            <rect x="65" y="140" width="10" height="10" fill="#F2F2F2" stroke="none"/>
-                            <rect x="95" y="140" width="10" height="10" fill="#F2F2F2" stroke="none"/>
-                            <rect x="125" y="140" width="10" height="10" fill="#F2F2F2" stroke="none"/>
-                        </svg>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="font-bold text-lg mb-2">Diseño Subestación MT/BT</h4>
-                        <p class="text-gray-400 text-sm">Memorias de cálculo y diseño unifilar para aprobación de operador de red.</p>
-                    </div>
-                </div>
 
-                <!-- SVG Diseño 2: Plano Redes Internas -->
-                <div class="bg-black rounded-sm overflow-hidden group border border-white/10">
-                    <div class="aspect-video bg-[#050505] relative overflow-hidden flex items-center justify-center">
-                        <svg viewBox="0 0 200 150" class="w-full h-full stroke-gray-400 fill-none group-hover:scale-105 transition-transform duration-500 opacity-80">
-                            <!-- Cuadrícula base (estilo AutoCAD) -->
-                            <pattern id="grid-cad" width="10" height="10" patternUnits="userSpaceOnUse">
-                                <rect width="10" height="10" fill="none" stroke="#1F1D1D" stroke-width="0.5"/>
-                            </pattern>
-                            <rect width="100%" height="100%" fill="url(#grid-cad)" stroke="none"/>
-                            
-                            <!-- Muros plano -->
-                            <path d="M 30 30 L 170 30 L 170 120 L 30 120 Z" stroke-width="2"/>
-                            <path d="M 80 30 L 80 120 M 120 30 L 120 80 L 170 80" stroke-width="2"/>
-                            <!-- Rutas eléctricas -->
-                            <path d="M 40 40 Q 60 40 60 60 T 90 90" stroke="#CE2926" stroke-width="1.5" stroke-dasharray="4 2"/>
-                            <path d="M 100 40 Q 140 40 140 60" stroke="#CE2926" stroke-width="1.5" stroke-dasharray="4 2"/>
-                            <!-- Símbolos (Toma/Luz) -->
-                            <circle cx="40" cy="40" r="3" fill="#CE2926" stroke="none"/>
-                            <circle cx="90" cy="90" r="3" fill="#CE2926" stroke="none"/>
-                            <circle cx="100" cy="40" r="3" fill="#CE2926" stroke="none"/>
-                            <circle cx="140" cy="60" r="3" fill="#CE2926" stroke="none"/>
-                        </svg>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="font-bold text-lg mb-2">Diseño de Redes Internas</h4>
-                        <p class="text-gray-400 text-sm">Proyección de carga y estandarización normativa para proyectos constructivos.</p>
-                    </div>
-                </div>
+           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+               <div class="bg-white p-8 rounded-sm border-t-4 border-carmin shadow-sm hover:shadow-xl transition-shadow group">
+                   <div class="bg-gray-100 w-14 h-14 flex items-center justify-center rounded-full mb-6 group-hover:bg-carmin group-hover:text-white transition-colors">
+                       <i class="ph ph-blueprint text-3xl"></i>
+                   </div>
+                   <h3 class="text-xl font-bold mb-3 text-ash">Diseño Eléctrico</h3>
+                   <p class="text-gray-500 text-sm leading-relaxed mb-4">Diseño de subestaciones, estudios de carga, cortocircuito y coordinación de protecciones para industria y constructoras.</p>
+               </div>
+              
+               <div class="bg-white p-8 rounded-sm border-t-4 border-black shadow-sm hover:shadow-xl transition-shadow group">
+                   <div class="bg-gray-100 w-14 h-14 flex items-center justify-center rounded-full mb-6 group-hover:bg-black group-hover:text-white transition-colors">
+                       <i class="ph ph-file-text text-3xl"></i>
+                   </div>
+                   <h3 class="text-xl font-bold mb-3 text-ash">Cumplimiento RETIE</h3>
+                   <p class="text-gray-500 text-sm leading-relaxed mb-4">Auditorías técnicas, declaraciones de cumplimiento y acompañamiento ante operadores de red para evitar multas.</p>
+               </div>
 
-                <!-- SVG Diseño 3: Modelado DIALux (Curvas fotométricas) -->
-                <div class="bg-black rounded-sm overflow-hidden group border border-white/10">
-                    <div class="aspect-video bg-[#111] relative overflow-hidden flex items-center justify-center p-4">
-                        <svg viewBox="0 0 200 150" class="w-full h-full fill-none group-hover:scale-105 transition-transform duration-500">
-                            <!-- Luminaria -->
-                            <rect x="90" y="20" width="20" height="5" fill="#F2F2F2"/>
-                            <!-- Conos de luz (curvas) -->
-                            <path d="M 100 25 Q 50 100 20 140 L 180 140 Q 150 100 100 25" fill="#CE2926" opacity="0.1" stroke="none"/>
-                            <path d="M 100 25 Q 70 90 40 140 L 160 140 Q 130 90 100 25" fill="#CE2926" opacity="0.2" stroke="none"/>
-                            <path d="M 100 25 Q 85 80 70 140 L 130 140 Q 115 80 100 25" fill="#CE2926" opacity="0.4" stroke="none"/>
-                            <!-- Nivel de suelo -->
-                            <line x1="10" y1="140" x2="190" y2="140" stroke="#F2F2F2" stroke-width="2"/>
-                        </svg>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="font-bold text-lg mb-2">Estudios de Iluminación</h4>
-                        <p class="text-gray-400 text-sm">Modelado técnico (DIALux) para optimización lumínica de áreas comunes y plantas.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Obras y Estudios Técnicos (SVG Graphics) -->
-    <section id="proyectos-obras" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="mb-12">
-                <span class="text-carmin font-bold tracking-widest uppercase text-sm mb-2 block">Trabajo en Campo</span>
-                <h2 class="text-3xl font-bold text-ash tracking-tight">Obras, Montajes y Estudios</h2>
-                <p class="text-gray-500 mt-2">Ejecución física, mantenimiento y regularización técnica bajo altos estándares.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-                
-                <!-- SVG Obra 1: Torre/Subestación -->
-                <div class="relative group overflow-hidden rounded-sm aspect-square bg-pearl border border-gray-200 flex items-center justify-center p-8">
-                    <svg viewBox="0 0 100 100" class="w-full h-full stroke-ash fill-none transition-transform duration-500 group-hover:stroke-carmin">
-                        <path d="M 50 10 L 20 90 M 50 10 L 80 90" stroke-width="3"/>
-                        <path d="M 35 50 L 65 50 M 28 70 L 72 70 M 42 30 L 58 30" stroke-width="2"/>
-                        <path d="M 20 20 L 80 20" stroke-width="2"/>
-                        <!-- Aisladores -->
-                        <circle cx="20" cy="20" r="3" fill="#1F1D1D" stroke="none"/>
-                        <circle cx="50" cy="10" r="3" fill="#1F1D1D" stroke="none"/>
-                        <circle cx="80" cy="20" r="3" fill="#1F1D1D" stroke="none"/>
-                    </svg>
-                    <div class="absolute inset-0 bg-white/90 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
-                        <span class="text-ash font-bold text-lg">Construcción de Subestaciones y Redes Aéreas</span>
-                    </div>
-                </div>
+               <div class="bg-white p-8 rounded-sm border-t-4 border-carmin shadow-sm hover:shadow-xl transition-shadow group">
+                   <div class="bg-gray-100 w-14 h-14 flex items-center justify-center rounded-full mb-6 group-hover:bg-carmin group-hover:text-white transition-colors">
+                       <i class="ph ph-wrench text-3xl"></i>
+                   </div>
+                   <h3 class="text-xl font-bold mb-3 text-ash">Montaje y Ejecución</h3>
+                   <p class="text-gray-500 text-sm leading-relaxed mb-4">Construcción de subestaciones, instalación de tableros, redes aéreas/subterráneas con estrictos controles de calidad.</p>
+               </div>
 
-                <!-- SVG Obra 2: Tablero Eléctrico -->
-                <div class="relative group overflow-hidden rounded-sm aspect-square bg-pearl border border-gray-200 flex items-center justify-center p-8">
-                    <svg viewBox="0 0 100 100" class="w-full h-full stroke-ash fill-none transition-transform duration-500 group-hover:stroke-carmin">
-                        <rect x="20" y="10" width="60" height="80" rx="2" stroke-width="3"/>
-                        <line x1="20" y1="30" x2="80" y2="30" stroke-width="2"/>
-                        <line x1="50" y1="30" x2="50" y2="90" stroke-width="2"/>
-                        <!-- Breakers / Medidores -->
-                        <rect x="30" y="40" width="10" height="15" fill="#1F1D1D" stroke="none"/>
-                        <rect x="30" y="60" width="10" height="15" fill="#1F1D1D" stroke="none"/>
-                        <rect x="60" y="40" width="10" height="15" fill="#1F1D1D" stroke="none"/>
-                        <circle cx="50" cy="20" r="5" stroke-width="2"/>
-                    </svg>
-                    <div class="absolute inset-0 bg-white/90 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
-                        <span class="text-ash font-bold text-lg">Instalación de Tableros Generales</span>
-                    </div>
-                </div>
 
-                <!-- SVG Obra 3: Calidad de energía / Onda -->
-                <div class="relative group overflow-hidden rounded-sm aspect-square bg-pearl border border-gray-200 flex items-center justify-center p-8">
-                    <svg viewBox="0 0 100 100" class="w-full h-full stroke-ash fill-none transition-transform duration-500 group-hover:stroke-carmin">
-                        <!-- Grid -->
-                        <path d="M 10 50 L 90 50 M 50 10 L 50 90" stroke-width="1" stroke="#ccc"/>
-                        <!-- Onda senoidal -->
-                        <path d="M 10 50 Q 30 10 50 50 T 90 50" stroke-width="3" class="group-hover:stroke-carmin"/>
-                        <!-- Onda armónica distorsionada -->
-                        <path d="M 10 50 Q 20 30 30 50 T 50 50 Q 60 70 70 50 T 90 50" stroke-width="1.5" stroke="#CE2926" stroke-dasharray="2 2"/>
-                    </svg>
-                    <div class="absolute inset-0 bg-white/90 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
-                        <span class="text-ash font-bold text-lg">Análisis de Calidad de Energía (Armónicos)</span>
-                    </div>
-                </div>
+               <div class="bg-white p-8 rounded-sm border-t-4 border-black shadow-sm hover:shadow-xl transition-shadow group">
+                   <div class="bg-gray-100 w-14 h-14 flex items-center justify-center rounded-full mb-6 group-hover:bg-black group-hover:text-white transition-colors">
+                       <i class="ph ph-lightning text-3xl"></i>
+                   </div>
+                   <h3 class="text-xl font-bold mb-3 text-ash">Calidad de Energía</h3>
+                   <p class="text-gray-500 text-sm leading-relaxed mb-4">Mantenimiento preventivo, termografía, evaluación de armónicos y optimización de consumo para reducir costos operativos.</p>
+               </div>
+           </div>
+       </div>
+   </section>
 
-                <!-- SVG Obra 4: Puesta a tierra -->
-                <div class="relative group overflow-hidden rounded-sm aspect-square bg-pearl border border-gray-200 flex items-center justify-center p-8">
-                    <svg viewBox="0 0 100 100" class="w-full h-full stroke-ash fill-none transition-transform duration-500 group-hover:stroke-carmin">
-                        <line x1="50" y1="20" x2="50" y2="50" stroke-width="4"/>
-                        <line x1="20" y1="50" x2="80" y2="50" stroke-width="4"/>
-                        <line x1="30" y1="65" x2="70" y2="65" stroke-width="4"/>
-                        <line x1="40" y1="80" x2="60" y2="80" stroke-width="4"/>
-                    </svg>
-                    <div class="absolute inset-0 bg-white/90 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
-                        <span class="text-ash font-bold text-lg">Medición y Mejoramiento de Puesta a Tierra</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Testimonials / Social Proof -->
-    <section id="testimonios" class="py-20 bg-ash text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-bold mb-12 text-center tracking-tight">Lo que dicen nuestros aliados</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white/5 p-8 rounded-sm border border-white/10 relative">
-                    <i class="ph-fill ph-quotes text-4xl text-carmin/50 absolute top-6 right-6"></i>
-                    <p class="text-gray-300 italic mb-6">"TED Ingeniería resolvió nuestros problemas de factor de potencia en la planta. Su diagnóstico fue rápido y la ejecución impecable, evitando paradas costosas en nuestra producción."</p>
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-bold text-lg">CM</div>
-                        <div>
-                            <strong class="block">Carlos M.</strong>
-                            <span class="text-sm text-gray-400">Jefe de Mantenimiento Industrial</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="bg-white/5 p-8 rounded-sm border border-white/10 relative">
-                    <i class="ph-fill ph-quotes text-4xl text-carmin/50 absolute top-6 right-6"></i>
-                    <p class="text-gray-300 italic mb-6">"El acompañamiento para lograr la certificación RETIE en nuestro último proyecto residencial fue excelente. Estuvieron con nosotros hasta el último trámite con el operador."</p>
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-bold text-lg">AR</div>
-                        <div>
-                            <strong class="block">Andrea R.</strong>
-                            <span class="text-sm text-gray-400">Directora de Obra</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="bg-white/5 p-8 rounded-sm border border-white/10 relative">
-                    <i class="ph-fill ph-quotes text-4xl text-carmin/50 absolute top-6 right-6"></i>
-                    <p class="text-gray-300 italic mb-6">"Un equipo altamente técnico y transparente. Nos presentaron un diseño de subestación moderno y escalable para nuestra ampliación."</p>
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-bold text-lg">JP</div>
-                        <div>
-                            <strong class="block">Javier P.</strong>
-                            <span class="text-sm text-gray-400">Gerente de Proyectos</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+   <!-- Marcas / Empresas Aliadas -->
+   <section class="py-12 bg-white border-b border-gray-200">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <p class="text-center text-sm font-semibold text-gray-400 uppercase tracking-widest mb-8">Empresas que han confiado en nuestro equipo</p>
+           <div class="flex flex-wrap justify-center items-center gap-12 opacity-80 grayscale hover:grayscale-0 transition-all duration-500">
+               <img src="https://static.wixstatic.com/media/fb8f3d_254b114883004e6fbd41309d6fa622a0~mv2.jpg/v1/fill/w_494,h_300,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/339562338_2492641340884319_5930665239782782309_n.jpg" alt="Empresa Aliada" class="h-16 md:h-20 object-contain mix-blend-multiply">
+               <img src="https://static.wixstatic.com/media/fb8f3d_f3e4590229ba441fba5fa5ec2f60d0f2~mv2.png/v1/fill/w_494,h_300,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Sin%20t%C3%ADtulo_edited.png" alt="Empresa Aliada" class="h-16 md:h-20 object-contain mix-blend-multiply">
+               <img src="https://static.wixstatic.com/media/fb8f3d_bad763846f0344419a57b818c8a34d7c~mv2.png/v1/fill/w_286,h_173,al_c,lg_1,q_85,enc_avif,quality_auto/Sin%20t%C3%ADtulo1_edited_edited.png" alt="Empresa Aliada" class="h-16 md:h-20 object-contain mix-blend-multiply">
+           </div>
+       </div>
+   </section>
 
-    <!-- Contact & Lead Gen Form -->
-    <section id="contacto" class="py-24 bg-white relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-pearl rounded-sm shadow-xl overflow-hidden flex flex-col lg:flex-row">
-                <!-- Info Lateral -->
-                <div class="bg-carmin text-white p-10 lg:w-2/5 flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-3xl font-bold mb-4">Hablemos de su proyecto</h3>
-                        <p class="text-white/80 mb-8 leading-relaxed">
-                            Déjenos sus datos y uno de nuestros ingenieros se pondrá en contacto en menos de 24 horas para programar una revisión preliminar sin costo.
-                        </p>
-                        <div class="space-y-6">
-                            <div class="flex items-center gap-4">
-                                <i class="ph-fill ph-envelope-simple text-2xl text-white/80"></i>
-                                <span>tedingproyectos@gmail.com</span>
-                            </div>
-                            <div class="flex items-center gap-4">
-                                <i class="ph-fill ph-phone text-2xl text-white/80"></i>
-                                <span>+57 322-734 4816</span>
-                            </div>
-                            <div class="flex items-center gap-4">
-                                <i class="ph-fill ph-map-pin text-2xl text-white/80"></i>
-                                <span>Santa Marta, Caribe y Territorio Nacional</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="mt-12 flex gap-4">
-                        <a href="https://www.instagram.com/tedingenieria" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
-                            <i class="ph-fill ph-instagram-logo text-xl"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/teddy-martinez-madariaga-752144106/" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
-                            <i class="ph-fill ph-linkedin-logo text-xl"></i>
-                        </a>
-                    </div>
-                </div>
 
-                <!-- Formulario -->
-                <div class="p-10 lg:w-3/5 bg-white">
-                    <form id="contactForm" class="space-y-6">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-1">Nombre Completo *</label>
-                                <input type="text" name="nombre" required class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-1">Empresa / Constructora *</label>
-                                <input type="text" name="empresa" required class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition">
-                            </div>
-                        </div>
-                        
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-1">Correo Electrónico *</label>
-                                <input type="email" name="correo" required class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-1">Teléfono / WhatsApp *</label>
-                                <input type="tel" name="telefono" required class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition">
-                            </div>
-                        </div>
+   <!-- Proyectos Ejecutados (Diseño - SVG Graphics) -->
+   <section id="proyectos-diseno" class="py-20 bg-ash text-white">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="mb-12">
+               <span class="text-carmin font-bold tracking-widest uppercase text-sm mb-2 block">Portafolio Visual</span>
+               <h2 class="text-3xl font-bold tracking-tight">Proyectos de Diseño Eléctrico</h2>
+               <p class="text-gray-400 mt-2">Esquemas, modelados y diseños de subestaciones.</p>
+           </div>
+           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+               <!-- SVG Diseño 1: Esquema Unifilar -->
+               <div class="bg-black rounded-sm overflow-hidden group border border-white/10">
+                   <div class="aspect-video bg-[#0a0a0a] relative overflow-hidden flex items-center justify-center p-4">
+                       <svg viewBox="0 0 200 150" class="w-full h-full stroke-carmin fill-none group-hover:scale-105 transition-transform duration-500">
+                           <!-- Línea principal MT -->
+                           <line x1="20" y1="30" x2="180" y2="30" stroke-width="3"/>
+                           <!-- Derivación a trafo -->
+                           <line x1="100" y1="30" x2="100" y2="60" stroke-width="2"/>
+                           <!-- Símbolo de transformador -->
+                           <circle cx="100" cy="70" r="10" stroke-width="2"/>
+                           <circle cx="100" cy="85" r="10" stroke-width="2"/>
+                           <!-- Línea BT -->
+                           <line x1="100" y1="95" x2="100" y2="120" stroke-width="2"/>
+                           <line x1="60" y1="120" x2="140" y2="120" stroke-width="3" stroke="#F2F2F2"/>
+                           <!-- Cargas -->
+                           <path d="M 70 120 L 70 140 M 100 120 L 100 140 M 130 120 L 130 140" stroke-width="2" stroke="#F2F2F2"/>
+                           <rect x="65" y="140" width="10" height="10" fill="#F2F2F2" stroke="none"/>
+                           <rect x="95" y="140" width="10" height="10" fill="#F2F2F2" stroke="none"/>
+                           <rect x="125" y="140" width="10" height="10" fill="#F2F2F2" stroke="none"/>
+                       </svg>
+                   </div>
+                   <div class="p-6">
+                       <h4 class="font-bold text-lg mb-2">Diseño Subestación MT/BT</h4>
+                       <p class="text-gray-400 text-sm">Memorias de cálculo y diseño unifilar para aprobación de operador de red.</p>
+                   </div>
+               </div>
 
-                        <div>
-                            <label class="block text-sm font-medium text-gray-700 mb-1">Servicio de Interés</label>
-                            <select name="servicio" class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition text-gray-700">
-                                <option value="Consultoria y Diseño">Consultoría y Diseño Eléctrico</option>
-                                <option value="Cumplimiento RETIE">Cumplimiento RETIE</option>
-                                <option value="Ejecucion y Montaje">Ejecución y Montaje</option>
-                                <option value="Mantenimiento">Mantenimiento y Calidad de Energía</option>
-                                <option value="Otro">Otro / Necesito Asesoría</option>
-                            </select>
-                        </div>
 
-                        <div>
-                            <label class="block text-sm font-medium text-gray-700 mb-1">Detalles del Proyecto (Opcional)</label>
-                            <textarea name="mensaje" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition"></textarea>
-                        </div>
+               <!-- SVG Diseño 2: Plano Redes Internas -->
+               <div class="bg-black rounded-sm overflow-hidden group border border-white/10">
+                   <div class="aspect-video bg-[#050505] relative overflow-hidden flex items-center justify-center">
+                       <svg viewBox="0 0 200 150" class="w-full h-full stroke-gray-400 fill-none group-hover:scale-105 transition-transform duration-500 opacity-80">
+                           <!-- Cuadrícula base (estilo AutoCAD) -->
+                           <pattern id="grid-cad" width="10" height="10" patternUnits="userSpaceOnUse">
+                               <rect width="10" height="10" fill="none" stroke="#1F1D1D" stroke-width="0.5"/>
+                           </pattern>
+                           <rect width="100%" height="100%" fill="url(#grid-cad)" stroke="none"/>
+                          
+                           <!-- Muros plano -->
+                           <path d="M 30 30 L 170 30 L 170 120 L 30 120 Z" stroke-width="2"/>
+                           <path d="M 80 30 L 80 120 M 120 30 L 120 80 L 170 80" stroke-width="2"/>
+                           <!-- Rutas eléctricas -->
+                           <path d="M 40 40 Q 60 40 60 60 T 90 90" stroke="#CE2926" stroke-width="1.5" stroke-dasharray="4 2"/>
+                           <path d="M 100 40 Q 140 40 140 60" stroke="#CE2926" stroke-width="1.5" stroke-dasharray="4 2"/>
+                           <!-- Símbolos (Toma/Luz) -->
+                           <circle cx="40" cy="40" r="3" fill="#CE2926" stroke="none"/>
+                           <circle cx="90" cy="90" r="3" fill="#CE2926" stroke="none"/>
+                           <circle cx="100" cy="40" r="3" fill="#CE2926" stroke="none"/>
+                           <circle cx="140" cy="60" r="3" fill="#CE2926" stroke="none"/>
+                       </svg>
+                   </div>
+                   <div class="p-6">
+                       <h4 class="font-bold text-lg mb-2">Diseño de Redes Internas</h4>
+                       <p class="text-gray-400 text-sm">Proyección de carga y estandarización normativa para proyectos constructivos.</p>
+                   </div>
+               </div>
 
-                        <button type="submit" id="submitBtn" class="w-full bg-ash text-white font-bold py-4 rounded-sm hover:bg-black transition-colors flex items-center justify-center gap-2">
-                            <span>Enviar Solicitud de Contacto</span>
-                            <i class="ph-bold ph-paper-plane-tilt"></i>
-                        </button>
 
-                        <div id="formStatus" class="hidden p-4 rounded-sm mt-4 text-center text-sm font-medium"></div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+               <!-- SVG Diseño 3: Modelado DIALux (Curvas fotométricas) -->
+               <div class="bg-black rounded-sm overflow-hidden group border border-white/10">
+                   <div class="aspect-video bg-[#111] relative overflow-hidden flex items-center justify-center p-4">
+                       <svg viewBox="0 0 200 150" class="w-full h-full fill-none group-hover:scale-105 transition-transform duration-500">
+                           <!-- Luminaria -->
+                           <rect x="90" y="20" width="20" height="5" fill="#F2F2F2"/>
+                           <!-- Conos de luz (curvas) -->
+                           <path d="M 100 25 Q 50 100 20 140 L 180 140 Q 150 100 100 25" fill="#CE2926" opacity="0.1" stroke="none"/>
+                           <path d="M 100 25 Q 70 90 40 140 L 160 140 Q 130 90 100 25" fill="#CE2926" opacity="0.2" stroke="none"/>
+                           <path d="M 100 25 Q 85 80 70 140 L 130 140 Q 115 80 100 25" fill="#CE2926" opacity="0.4" stroke="none"/>
+                           <!-- Nivel de suelo -->
+                           <line x1="10" y1="140" x2="190" y2="140" stroke="#F2F2F2" stroke-width="2"/>
+                       </svg>
+                   </div>
+                   <div class="p-6">
+                       <h4 class="font-bold text-lg mb-2">Estudios de Iluminación</h4>
+                       <p class="text-gray-400 text-sm">Modelado técnico (DIALux) para optimización lumínica de áreas comunes y plantas.</p>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </section>
 
-    <!-- Footer -->
-    <footer class="bg-black text-gray-400 py-12 border-t border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-2">
-                <span class="text-white text-2xl font-extrabold tracking-tighter">TED</span>
-                <i class="ph-fill ph-lightning text-carmin text-xl"></i>
-                <span class="text-xs tracking-widest uppercase mt-1">Ingeniería</span>
-            </div>
-            <p class="text-sm">© 2024 TED Ingeniería. Todos los derechos reservados.</p>
-            <div class="flex gap-4">
-                <a href="#" class="hover:text-white transition">Política de Privacidad</a>
-            </div>
-        </div>
-    </footer>
 
-    <!-- Botón flotante de WhatsApp -->
-    <a href="https://wa.me/573227344816?text=Hola,%20TED%20Ingenier%C3%ADa.%20Me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20sobre%20un%20proyecto%20el%C3%A9ctrico." target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 hover:-translate-y-1 transition-all z-50 flex items-center justify-center" title="Contáctanos por WhatsApp">
-        <i class="ph-fill ph-whatsapp-logo text-3xl"></i>
-    </a>
+   <!-- Obras y Estudios Técnicos (SVG Graphics) -->
+   <section id="proyectos-obras" class="py-20 bg-white">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="mb-12">
+               <span class="text-carmin font-bold tracking-widest uppercase text-sm mb-2 block">Trabajo en Campo</span>
+               <h2 class="text-3xl font-bold text-ash tracking-tight">Obras, Montajes y Estudios</h2>
+               <p class="text-gray-500 mt-2">Ejecución física, mantenimiento y regularización técnica bajo altos estándares.</p>
+           </div>
+           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+              
+               <!-- SVG Obra 1: Torre/Subestación -->
+               <div class="relative group overflow-hidden rounded-sm aspect-square bg-pearl border border-gray-200 flex items-center justify-center p-8">
+                   <svg viewBox="0 0 100 100" class="w-full h-full stroke-ash fill-none transition-transform duration-500 group-hover:stroke-carmin">
+                       <path d="M 50 10 L 20 90 M 50 10 L 80 90" stroke-width="3"/>
+                       <path d="M 35 50 L 65 50 M 28 70 L 72 70 M 42 30 L 58 30" stroke-width="2"/>
+                       <path d="M 20 20 L 80 20" stroke-width="2"/>
+                       <!-- Aisladores -->
+                       <circle cx="20" cy="20" r="3" fill="#1F1D1D" stroke="none"/>
+                       <circle cx="50" cy="10" r="3" fill="#1F1D1D" stroke="none"/>
+                       <circle cx="80" cy="20" r="3" fill="#1F1D1D" stroke="none"/>
+                   </svg>
+                   <div class="absolute inset-0 bg-white/90 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                       <span class="text-ash font-bold text-lg">Construcción de Subestaciones y Redes Aéreas</span>
+                   </div>
+               </div>
 
-    <!-- Script para enviar datos a GAS -->
-    <script>
-        const form = document.getElementById('contactForm');
-        const submitBtn = document.getElementById('submitBtn');
-        const formStatus = document.getElementById('formStatus');
 
-        // URL de tu Google Apps Script (Actualizada)
-        const scriptURL = 'https://script.google.com/macros/s/AKfycbyY5WuY8MrP6RAMScOI_K_VjHo-6XR-cWKfZ6gIdvxdAAoZCC5pmG3iddTLvv8huiHZcg/exec';
+               <!-- SVG Obra 2: Tablero Eléctrico -->
+               <div class="relative group overflow-hidden rounded-sm aspect-square bg-pearl border border-gray-200 flex items-center justify-center p-8">
+                   <svg viewBox="0 0 100 100" class="w-full h-full stroke-ash fill-none transition-transform duration-500 group-hover:stroke-carmin">
+                       <rect x="20" y="10" width="60" height="80" rx="2" stroke-width="3"/>
+                       <line x1="20" y1="30" x2="80" y2="30" stroke-width="2"/>
+                       <line x1="50" y1="30" x2="50" y2="90" stroke-width="2"/>
+                       <!-- Breakers / Medidores -->
+                       <rect x="30" y="40" width="10" height="15" fill="#1F1D1D" stroke="none"/>
+                       <rect x="30" y="60" width="10" height="15" fill="#1F1D1D" stroke="none"/>
+                       <rect x="60" y="40" width="10" height="15" fill="#1F1D1D" stroke="none"/>
+                       <circle cx="50" cy="20" r="5" stroke-width="2"/>
+                   </svg>
+                   <div class="absolute inset-0 bg-white/90 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                       <span class="text-ash font-bold text-lg">Instalación de Tableros Generales</span>
+                   </div>
+               </div>
 
-        form.addEventListener('submit', e => {
-            e.preventDefault();
-            
-            const originalBtnText = submitBtn.innerHTML;
-            submitBtn.innerHTML = '<i class="ph-bold ph-spinner animate-spin"></i> Enviando...';
-            submitBtn.disabled = true;
-            submitBtn.classList.add('opacity-70');
-            formStatus.classList.add('hidden');
 
-            const formData = new FormData(form);
+               <!-- SVG Obra 3: Calidad de energía / Onda -->
+               <div class="relative group overflow-hidden rounded-sm aspect-square bg-pearl border border-gray-200 flex items-center justify-center p-8">
+                   <svg viewBox="0 0 100 100" class="w-full h-full stroke-ash fill-none transition-transform duration-500 group-hover:stroke-carmin">
+                       <!-- Grid -->
+                       <path d="M 10 50 L 90 50 M 50 10 L 50 90" stroke-width="1" stroke="#ccc"/>
+                       <!-- Onda senoidal -->
+                       <path d="M 10 50 Q 30 10 50 50 T 90 50" stroke-width="3" class="group-hover:stroke-carmin"/>
+                       <!-- Onda armónica distorsionada -->
+                       <path d="M 10 50 Q 20 30 30 50 T 50 50 Q 60 70 70 50 T 90 50" stroke-width="1.5" stroke="#CE2926" stroke-dasharray="2 2"/>
+                   </svg>
+                   <div class="absolute inset-0 bg-white/90 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                       <span class="text-ash font-bold text-lg">Análisis de Calidad de Energía (Armónicos)</span>
+                   </div>
+               </div>
 
-            fetch(scriptURL, { method: 'POST', body: formData})
-                .then(response => {
-                    formStatus.classList.remove('hidden');
-                    formStatus.classList.remove('bg-red-100', 'text-red-700');
-                    formStatus.classList.add('bg-green-100', 'text-green-800');
-                    formStatus.innerHTML = '¡Gracias! Hemos recibido su solicitud. Nos comunicaremos muy pronto.';
-                    form.reset();
-                })
-                .catch(error => {
-                    console.error('Error!', error.message);
-                    formStatus.classList.remove('hidden');
-                    formStatus.classList.remove('bg-green-100', 'text-green-800');
-                    formStatus.classList.add('bg-red-100', 'text-red-700');
-                    formStatus.innerHTML = 'Hubo un error de conexión. Por favor contáctenos directamente al WhatsApp usando el botón flotante.';
-                })
-                .finally(() => {
-                    submitBtn.innerHTML = originalBtnText;
-                    submitBtn.disabled = false;
-                    submitBtn.classList.remove('opacity-70');
-                });
-        });
-    </script>
+
+               <!-- SVG Obra 4: Puesta a tierra -->
+               <div class="relative group overflow-hidden rounded-sm aspect-square bg-pearl border border-gray-200 flex items-center justify-center p-8">
+                   <svg viewBox="0 0 100 100" class="w-full h-full stroke-ash fill-none transition-transform duration-500 group-hover:stroke-carmin">
+                       <line x1="50" y1="20" x2="50" y2="50" stroke-width="4"/>
+                       <line x1="20" y1="50" x2="80" y2="50" stroke-width="4"/>
+                       <line x1="30" y1="65" x2="70" y2="65" stroke-width="4"/>
+                       <line x1="40" y1="80" x2="60" y2="80" stroke-width="4"/>
+                   </svg>
+                   <div class="absolute inset-0 bg-white/90 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                       <span class="text-ash font-bold text-lg">Medición y Mejoramiento de Puesta a Tierra</span>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </section>
+
+
+   <!-- Testimonials / Social Proof -->
+   <section id="testimonios" class="py-20 bg-ash text-white">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <h2 class="text-3xl font-bold mb-12 text-center tracking-tight">Lo que dicen nuestros aliados</h2>
+           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+               <div class="bg-white/5 p-8 rounded-sm border border-white/10 relative">
+                   <i class="ph-fill ph-quotes text-4xl text-carmin/50 absolute top-6 right-6"></i>
+                   <p class="text-gray-300 italic mb-6">"TED Ingeniería resolvió nuestros problemas de factor de potencia en la planta. Su diagnóstico fue rápido y la ejecución impecable, evitando paradas costosas en nuestra producción."</p>
+                   <div class="flex items-center gap-4">
+                       <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-bold text-lg">CM</div>
+                       <div>
+                           <strong class="block">Carlos M.</strong>
+                           <span class="text-sm text-gray-400">Jefe de Mantenimiento Industrial</span>
+                       </div>
+                   </div>
+               </div>
+               <div class="bg-white/5 p-8 rounded-sm border border-white/10 relative">
+                   <i class="ph-fill ph-quotes text-4xl text-carmin/50 absolute top-6 right-6"></i>
+                   <p class="text-gray-300 italic mb-6">"El acompañamiento para lograr la certificación RETIE en nuestro último proyecto residencial fue excelente. Estuvieron con nosotros hasta el último trámite con el operador."</p>
+                   <div class="flex items-center gap-4">
+                       <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-bold text-lg">AR</div>
+                       <div>
+                           <strong class="block">Andrea R.</strong>
+                           <span class="text-sm text-gray-400">Directora de Obra</span>
+                       </div>
+                   </div>
+               </div>
+               <div class="bg-white/5 p-8 rounded-sm border border-white/10 relative">
+                   <i class="ph-fill ph-quotes text-4xl text-carmin/50 absolute top-6 right-6"></i>
+                   <p class="text-gray-300 italic mb-6">"Un equipo altamente técnico y transparente. Nos presentaron un diseño de subestación moderno y escalable para nuestra ampliación."</p>
+                   <div class="flex items-center gap-4">
+                       <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-bold text-lg">JP</div>
+                       <div>
+                           <strong class="block">Javier P.</strong>
+                           <span class="text-sm text-gray-400">Gerente de Proyectos</span>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </section>
+
+
+   <!-- Contact & Lead Gen Form -->
+   <section id="contacto" class="py-24 bg-white relative">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div class="bg-pearl rounded-sm shadow-xl overflow-hidden flex flex-col lg:flex-row">
+               <!-- Info Lateral -->
+               <div class="bg-carmin text-white p-10 lg:w-2/5 flex flex-col justify-between">
+                   <div>
+                       <h3 class="text-3xl font-bold mb-4">Hablemos de su proyecto</h3>
+                       <p class="text-white/80 mb-8 leading-relaxed">
+                           Déjenos sus datos y uno de nuestros ingenieros se pondrá en contacto en menos de 24 horas para programar una revisión preliminar sin costo.
+                       </p>
+                       <div class="space-y-6">
+                           <div class="flex items-center gap-4">
+                               <i class="ph-fill ph-envelope-simple text-2xl text-white/80"></i>
+                               <span>tedingproyectos@gmail.com</span>
+                           </div>
+                           <div class="flex items-center gap-4">
+                               <i class="ph-fill ph-phone text-2xl text-white/80"></i>
+                               <span>+57 322-734 4816</span>
+                           </div>
+                           <div class="flex items-center gap-4">
+                               <i class="ph-fill ph-map-pin text-2xl text-white/80"></i>
+                               <span>Santa Marta, Caribe y Territorio Nacional</span>
+                           </div>
+                       </div>
+                   </div>
+                   <div class="mt-12 flex gap-4">
+                       <a href="https://www.instagram.com/tedingenieria" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+                           <i class="ph-fill ph-instagram-logo text-xl"></i>
+                       </a>
+                       <a href="https://www.linkedin.com/in/teddy-martinez-madariaga-752144106/" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+                           <i class="ph-fill ph-linkedin-logo text-xl"></i>
+                       </a>
+                   </div>
+               </div>
+
+
+               <!-- Formulario -->
+               <div class="p-10 lg:w-3/5 bg-white">
+                   <form id="contactForm" class="space-y-6">
+                       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                           <div>
+                               <label class="block text-sm font-medium text-gray-700 mb-1">Nombre Completo *</label>
+                               <input type="text" name="nombre" required class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition">
+                           </div>
+                           <div>
+                               <label class="block text-sm font-medium text-gray-700 mb-1">Empresa / Constructora *</label>
+                               <input type="text" name="empresa" required class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition">
+                           </div>
+                       </div>
+                      
+                       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                           <div>
+                               <label class="block text-sm font-medium text-gray-700 mb-1">Correo Electrónico *</label>
+                               <input type="email" name="correo" required class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition">
+                           </div>
+                           <div>
+                               <label class="block text-sm font-medium text-gray-700 mb-1">Teléfono / WhatsApp *</label>
+                               <input type="tel" name="telefono" required class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition">
+                           </div>
+                       </div>
+
+
+                       <div>
+                           <label class="block text-sm font-medium text-gray-700 mb-1">Servicio de Interés</label>
+                           <select name="servicio" class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition text-gray-700">
+                               <option value="Consultoria y Diseño">Consultoría y Diseño Eléctrico</option>
+                               <option value="Cumplimiento RETIE">Cumplimiento RETIE</option>
+                               <option value="Ejecucion y Montaje">Ejecución y Montaje</option>
+                               <option value="Mantenimiento">Mantenimiento y Calidad de Energía</option>
+                               <option value="Otro">Otro / Necesito Asesoría</option>
+                           </select>
+                       </div>
+
+
+                       <div>
+                           <label class="block text-sm font-medium text-gray-700 mb-1">Detalles del Proyecto (Opcional)</label>
+                           <textarea name="mensaje" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-sm focus:ring-2 focus:ring-carmin focus:border-carmin outline-none bg-gray-50 transition"></textarea>
+                       </div>
+
+
+                       <button type="submit" id="submitBtn" class="w-full bg-ash text-white font-bold py-4 rounded-sm hover:bg-black transition-colors flex items-center justify-center gap-2">
+                           <span>Enviar Solicitud de Contacto</span>
+                           <i class="ph-bold ph-paper-plane-tilt"></i>
+                       </button>
+
+
+                       <div id="formStatus" class="hidden p-4 rounded-sm mt-4 text-center text-sm font-medium"></div>
+                   </form>
+               </div>
+           </div>
+       </div>
+   </section>
+
+
+   <!-- Footer -->
+   <footer class="bg-black text-gray-400 py-12 border-t border-white/10">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+           <div class="flex items-center gap-2">
+               <span class="text-white text-2xl font-extrabold tracking-tighter">TED</span>
+               <i class="ph-fill ph-lightning text-carmin text-xl"></i>
+               <span class="text-xs tracking-widest uppercase mt-1">Ingeniería</span>
+           </div>
+           <p class="text-sm">© 2024 TED Ingeniería. Todos los derechos reservados.</p>
+           <div class="flex gap-4">
+               <a href="#" class="hover:text-white transition">Política de Privacidad</a>
+           </div>
+       </div>
+   </footer>
+
+
+   <!-- Botón flotante de WhatsApp -->
+   <a href="https://wa.me/573227344816?text=Hola,%20TED%20Ingenier%C3%ADa.%20Me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20sobre%20un%20proyecto%20el%C3%A9ctrico." target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 hover:-translate-y-1 transition-all z-50 flex items-center justify-center" title="Contáctanos por WhatsApp">
+       <i class="ph-fill ph-whatsapp-logo text-3xl"></i>
+   </a>
+
+
+   <!-- Script para enviar datos a GAS -->
+   <script>
+       const form = document.getElementById('contactForm');
+       const submitBtn = document.getElementById('submitBtn');
+       const formStatus = document.getElementById('formStatus');
+
+
+       // REEMPLAZAR ESTA URL CON TU GOOGLE APPS SCRIPT WEB APP URL
+       const scriptURL = 'https://script.google.com/macros/s/AKfycbzoDCC_S64jUMH9I6oeglxLpZwQ49WYyiK0uIRlVaIhXNKZdhX4yxRWeEPaaXBhuEkC1g/exec';
+
+
+       form.addEventListener('submit', e => {
+           e.preventDefault();
+          
+           const originalBtnText = submitBtn.innerHTML;
+           submitBtn.innerHTML = '<i class="ph-bold ph-spinner animate-spin"></i> Enviando...';
+           submitBtn.disabled = true;
+           submitBtn.classList.add('opacity-70');
+           formStatus.classList.add('hidden');
+
+
+           const formData = new FormData(form);
+
+
+           fetch(scriptURL, { method: 'POST', body: formData})
+               .then(response => {
+                   formStatus.classList.remove('hidden');
+                   formStatus.classList.remove('bg-red-100', 'text-red-700');
+                   formStatus.classList.add('bg-green-100', 'text-green-800');
+                   formStatus.innerHTML = '¡Gracias! Hemos recibido su solicitud. Nos comunicaremos muy pronto.';
+                   form.reset();
+               })
+               .catch(error => {
+                   console.error('Error!', error.message);
+                   formStatus.classList.remove('hidden');
+                   formStatus.classList.remove('bg-green-100', 'text-green-800');
+                   formStatus.classList.add('bg-red-100', 'text-red-700');
+                   formStatus.innerHTML = 'Hubo un error de conexión. Por favor contáctenos directamente al WhatsApp usando el botón flotante.';
+               })
+               .finally(() => {
+                   submitBtn.innerHTML = originalBtnText;
+                   submitBtn.disabled = false;
+                   submitBtn.classList.remove('opacity-70');
+               });
+       });
+   </script>
 </body>
 </html>
 
